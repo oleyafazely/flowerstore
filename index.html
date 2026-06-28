@@ -12,40 +12,72 @@
             text-decoration: none; 
         
         }
+        .bg-image{
+            background-image: url(./image/two.jpg);
+              
+                  
+            background-repeat: no-repeat;
+            background-size: cover; 
+               
+                     
+            width: 100%;
+            padding: 50px;
+            
+        }
+        .two{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .navbarr{
+            background-color: #f1ead8a8;
+            border-top-left-radius: 70px;
+            border-bottom-right-radius: 70px;
+            border-top-right-radius: 20px;
+            border-bottom-left-radius: 20px;
+            
+        }
+        .linke{
+            text-decoration: none;
+            font-size: 50px;
+        }
+        
     </style>
 </head>
 <body>
     <!-- navbar -->
      <div class="container">
-        <div class="row ">
-             <div class="col-lg-8">
+        <div class="row navbarr p-3 ">
+             <div class="col-lg-8 text-light ">
             <i class="fa-solid fa-location-arrow "></i>
-        <a class="link text-dark me-3" href="">123 Street , new york </a>
+        <a class="link text-secondary me-3" href="">123 Street , new york </a>
         <i class="fa-solid fa-envelope ms-3"></i>
-        <a class="link text-dark" href="">Email@Example.com</a>
+        <a class="link text-secondary " href="">Email@Example.com</a>
         </div>
 
-        <div class="col-lg-4">
-            <a class="link text-dark" href="">privacy policy / </a>
-            <a class="link text-dark" href="">Terms of Use / </a>
-            <a class="link text-dark " href="">Sales and refunds</a>
+        <div class="col-lg-4 ">
+            <a class="link text-secondary " href="">privacy policy / </a>
+            <a class="link text-secondary " href="">Terms of Use / </a>
+            <a class="link text-secondary  " href="">Sales and refunds</a>
         </div>
         </div>
+    
+    
 
         <div class="row navbar">
              <div class="col-md-3">
-                <a class="link" href="">FlowerStore</a>
+                <a class="linke text-secondary " href="">FlowerStore</a>
              </div>
-             <div class="col-md-3">
-                <div cl>
+             <div class="col-md-3 ">
+                <div >
                 <div class="d-flex align-items-center gap-3">
 
-                        <a class="link" href="#">Home</a>
-                        <a class="link" href="#">Shop</a>
-                        <a class="link" href="#">Contact</a>
+                        <a class="link text-secondary " href="#">Home</a>
+                        <a class="link text-secondary " href="#">Shop</a>
+                        <a class="link text-secondary" href="#">Contact</a>
 
-                        <div class="dropdown">
-                            <a class="btn dropdown-toggle"
+                            <div class="dropdown">
+                            <a class="text-secondary btn dropdown-toggle"
                             href="#"
                             role="button"
                             data-bs-toggle="dropdown">
@@ -53,9 +85,9 @@
                             </a>
 
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li><a class="dropdown-item" href="#">Something else</a></li>
+                                <li><a class="text-secondary dropdown-item" href="#">Action</a></li>
+                                <li><a class="text-secondary dropdown-item" href="#">Another action</a></li>
+                                <li><a class="text-secondary dropdown-item" href="#">Something else</a></li>
                             </ul>
                         </div>
 
@@ -63,8 +95,90 @@
 
              </div>
         </div>
+             </div>
+             </div>
+
+             <!-- body -->
+
+             <div class="container-fluid my-3  p-0">
+                <div class="bg-image text-light ">
+                    
+                        <h1 class="text-center my-5">Shop</h1>
+                    <div class="two">
+                    <a class="link text-light " href="">Shop / </a>
+                    <a href="" class="link text-light mx-3">Pages / </a>
+                    <h3>shop</h3>
+                    </div>
 
 
-     </div>
+                </div>
+             </div>
+
+             <!-- body -->
+
+             <div class="container">
+                <div class="row">
+
+
+
+                    <!-- first -->
+                     <div>
+                        <h1>flower shop</h1>
+                        <div>
+                            <input type="search" class="gap-0" placeholder="keywords">
+                        <i class="fa-solid fa-magnifying-glass bg-light p-2 gap-0"></i>
+                        </div>
+
+                        <h1>categories</h1>
+                        <div class="row">
+                        <div class="col-9">
+                            <a class="text-secondary link" href="">
+                                <i class="fa-solid fa-leaf"></i>
+                                tulip
+                            </a><br><br>
+                            <a class="text-secondary link"  href="">
+                                <i class="fa-solid fa-leaf"></i>
+                                rose                             </a><br><br>
+                            <a class="text-secondary link"  href="">
+                                <i class="fa-solid fa-leaf"></i>
+                                narges
+                            </a><br><br>
+                            <a class="text-secondary link "  href="">
+                                <i class="fa-solid fa-leaf"></i>
+                                lilum
+                            </a><br><br>
+                            <a class="text-secondary link"   href="">
+                                <i class="fa-solid fa-leaf"></i>
+                                holandy
+                            </a>
+
+                        </div>
+
+                        <div class="col-3">
+                            <p>(4)</p>
+                            <p>(4)</p>
+                            <p>(4)</p>
+                            <p>(4)</p>
+                            <p>(4)</p>
+                        </div>
+                        </div>
+
+                        <div>
+                            <h1 class="my-5">price</h1>
+                            <input type="range" class="form-range">
+                        </div>
+
+
+                     </div>
+
+
+
+
+                </div>
+             </div>
+
+
+
+
 </body>
 </html>
