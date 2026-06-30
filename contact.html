@@ -39,6 +39,112 @@
         .bg-img{
     background-image: url(./image/two.jpg);
 }
+
+   /* footer */
+       
+        .footer-section{
+    background:#f1ead8a8;
+    color:#a5a29ae4;
+    padding:70px 0 20px;
+}
+
+.logo{
+    color:#a5a29ae4;
+    font-weight:bold;
+}
+
+.footer-top{
+    border-bottom:1px solid #a5a29ae4;
+}
+
+.subscribe-box{
+    display:flex;
+    background:#a5a29ae4;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.subscribe-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:16px 25px;
+}
+
+.subscribe-box button{
+    border:none;
+    background:#a5a29ae4;
+    color:#ddd;
+    font-weight:600;
+    padding:0 30px;
+}
+
+.social-icon{
+    width:50px;
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:#a5a29ae4;
+    text-decoration:none;
+    margin-left:8px;
+    transition:.3s;
+}
+
+.social-icon:hover{
+    background:#a5a29ae4;
+    color:#a5a29ae4;
+}
+
+.footer-section h3{
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.footer-section p{
+    color:#a5a29ae4;
+    line-height:2;
+}
+
+.footer-links{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links li{
+    margin-bottom:12px;
+}
+
+.footer-links a{
+    color:#a5a29ae4;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:brown;
+    padding-left:5px;
+}
+
+.read-btn{
+    background:transparent;
+    border:1px solid #a5a29ae4;
+    color:#a5a29ae4;
+    padding:10px 25px;
+    border-radius:30px;
+}
+
+.payment-icons i{
+    font-size:40px;
+    margin-right:10px;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.15);
+    color:#a5a29ae4;
+}
     </style>
 </head>
 <body>
@@ -126,38 +232,185 @@
              <iframe src="https://maps.app.goo.gl/Bk4v712dYTBChdb2A"  frameborder="0"></iframe>
 
              <div class="container">
-                <div class="row">
-                <div class="col-6">
+                <div >
+                <div class="my-5">
                     <input type="text" class="form-control " placeholder="Name"><br><br>
                     <input type="email" class="form-control " placeholder="Enter your email"><br><br>
                     <textarea placeholder="your messsage" class="form-control " name="" id=""></textarea>
-                    <button class="btn btn-light form-control">submit</button>
+                    <button class="btn btn-light form-control my-3">submit</button>
                 </div>
 
-                <div class="col-4">
-                    <div >
-                        <i class="fa-solid fa-location-crosshairs "></i>
-                        <h1>Address</h1>
-                        <p>123 street new york</p>
-                    </div>
-
-                     <div>
-                        <i class="fa-solid fa-location-crosshairs"></i>
-                        <h1>Address</h1>
-                        <p>123 street new york</p>
-                    </div>
-
-                     <div>
-                        <i class="fa-solid fa-location-crosshairs"></i>
-                        <h1>Address</h1>
-                        <p>123 street new york</p>
-                    </div>
-
-                </div>
+                
              </div>
              </div>
 
     </div>
+
+       <!-- footer -->
+
+
+             <footer class="footer-section">
+
+    <div class="container">
+
+        <!-- Top Footer -->
+
+        <div class="row align-items-center footer-top pb-4 mb-5">
+
+            <div class="col-lg-3 mb-4 mb-lg-0">
+
+                <h2 class="logo">FlowerStore</h2>
+
+                <p class="text-secondary m-0">Fresh products</p>
+
+            </div>
+
+            <div class="col-lg-6 mb-4 mb-lg-0">
+
+                <div class="subscribe-box">
+
+                    <input type="email" placeholder="Your Email">
+
+                    <button>Subscribe Now</button>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 text-lg-end">
+
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Content -->
+
+        <div class="row g-4">
+
+            <div class="col-lg-3">
+
+                <h3>Why People Like us!</h3>
+
+                <p>
+
+                    typesetting, remaining essentially unchanged.
+
+                    It was popularised in the 1960s with the like
+
+                    Aldus PageMaker including of Lorem Ipsum.
+
+                </p>
+
+                <button class="read-btn">Read More</button>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h3>Shop Info</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">About Us</a></li>
+
+                    <li><a href="#">Contact Us</a></li>
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                    <li><a href="#">Terms & Condition</a></li>
+
+                    <li><a href="#">Return Policy</a></li>
+
+                    <li><a href="#">FAQs & Help</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h3>Account</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">My Account</a></li>
+
+                    <li><a href="#">Shop Details</a></li>
+
+                    <li><a href="#">Shopping Cart</a></li>
+
+                    <li><a href="#">Wishlist</a></li>
+
+                    <li><a href="#">Order History</a></li>
+
+                    <li><a href="#">International Orders</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h3>Contact</h3>
+
+                <p>Address: 1429 Netus Rd, NY 48247</p>
+
+                <p>Email: Example@gmail.com</p>
+
+                <p>Phone: +0123 4567 8910</p>
+
+                <h5 class="mt-4">Payment Accepted</h5>
+
+                <!-- <div class="payment-icons">
+
+                    <i class="fab fa-cc-visa"></i>
+
+                    <i class="fab fa-cc-mastercard"></i>
+
+                    <i class="fab fa-cc-discover"></i>
+
+                    <i class="fab fa-cc-paypal"></i>
+
+                </div> 
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+
+        <div class="footer-bottom mt-5 pt-4">
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+                    © Your Site Name, All right reserved.
+
+                </div>
+
+                <div class="col-md-6 text-md-end">
+
+                    Designed By HTML Codex
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
 
 </body>
 </html>

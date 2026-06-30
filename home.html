@@ -237,7 +237,7 @@
 <body>
 
 
-        <!-- navbar -->
+        <!-- navbar
      <div class="container">
         <div class="row navbarr p-3 ">
              <div class="col-lg-8 text-light ">
@@ -288,7 +288,90 @@
              </div>
         </div>
              </div>
-             </div>
+             </div> -->
+              <!-- Top bar -->
+<div class="container-fluid navbarr text-light py-2">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-8 d-flex flex-wrap align-items-center gap-3">
+        <div>
+          <i class="fa-solid fa-location-arrow"></i>
+          <a class="text-secondary text-decoration-none" href="">
+            123 Street, New York
+          </a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-envelope"></i>
+          <a class="text-secondary text-decoration-none" href="">
+            Email@example.com
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-4 text-md-end mt-2 mt-md-0">
+        <a class="text-secondary text-decoration-none me-2" href="">Privacy Policy /</a>
+        <a class="text-secondary text-decoration-none me-2" href="">Terms of Use /</a>
+        <a class="text-secondary text-decoration-none" href="">Sales and Refunds</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Main Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="#">
+      FlowerStore
+    </a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <!-- Links -->
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Shop</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button"
+            data-bs-toggle="dropdown">
+            Dropdown
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else</a></li>
+          </ul>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
 
              <!-- body -->
 
@@ -412,120 +495,169 @@
 
         </section>
 
-        <div class="row car">
-            <div class="col-2 carr p-5 text-center bg-light mx-3" >
-                <div  >
-                    <i class="fa-solid p-3 fa-car bg-secondary "></i>
-                </div>
-                <p class="my-4">free shipping</p>
-            </div>
+        
 
-             <div class="col-2 carr p-5 text-center bg-light mx-3" >
-                <div class="">
-                    <i class="fa-solid fa-car bg-secondary p-3"></i>
-                </div>
-                <p class="my-4">free shipping</p>
-            </div>
+        <div class="container my-5">
 
-             <div class="col-2 carr p-5 text-center bg-light mx-3">
-                <div class="">
-                    <i class="fa-solid fa-car bg-secondary p-3"></i>
-                </div>
-                <p class="my-4">free shipping</p>
-            </div>
+  <div class="row g-4 text-center">
 
-             <div class="col-2 carr p-5 text-center bg-light mx-3">
-                <div class="">
-                    <i class="bg-secondary fa-solid fa-car p-3"></i>
-                </div>
-                <p class="my-4">free shipping</p>
-            </div>
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="p-4 bg-light rounded shadow-sm h-100">
+        <i class="fa-solid fa-truck-fast fa-2x text-success mb-3"></i>
+        <h6>Free Shipping</h6>
+        <p class="text-secondary mb-0">On all orders above $50</p>
+      </div>
+    </div>
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="p-4 bg-light rounded shadow-sm h-100">
+        <i class="fa-solid fa-seedling fa-2x text-success mb-3"></i>
+        <h6>Fresh Flowers</h6>
+        <p class="text-secondary mb-0">Direct from garden</p>
+      </div>
+    </div>
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="p-4 bg-light rounded shadow-sm h-100">
+        <i class="fa-solid fa-heart fa-2x text-success mb-3"></i>
+        <h6>Beautiful Design</h6>
+        <p class="text-secondary mb-0">Perfect for gifts</p>
+      </div>
+    </div>
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="p-4 bg-light rounded shadow-sm h-100">
+        <i class="fa-solid fa-tags fa-2x text-success mb-3"></i>
+        <h6>Best Prices</h6>
+        <p class="text-secondary mb-0">Affordable flowers</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+        
+
+        <div class="container my-5">
+
+  <!-- title -->
+  <div class="row">
+    <div class="col-12">
+      <h2 class="mb-4">Our Organic Flowers</h2>
+    </div>
+  </div>
+
+  <!-- products grid -->
+  <div class="row g-4">
+
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Rose Flower</h5>
+          <p class="text-muted">Fresh and natural flower</p>
+          <a class="btn btn-success w-100">Buy Now</a>
         </div>
+      </div>
+    </div>
 
-        <div class="container">
-            <div class="row my-5">
-            <h1 class="my-3">our organic flower</h1>
-
-             <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
-
-                 <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-
-                                         <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-
-                                         <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Tulip Flower</h5>
+          <p class="text-muted">Beautiful spring flower</p>
+          <a class="btn btn-success w-100">Buy Now</a>
         </div>
+      </div>
+    </div>
 
-
-        <div class="row my-5">
-             <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
-
-                 <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-
-                                         <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-
-                                         <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Lily Flower</h5>
+          <p class="text-muted">Elegant white flower</p>
+          <a class="btn btn-success w-100">Buy Now</a>
         </div>
-        </div>
+      </div>
+    </div>
 
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Orchid Flower</h5>
+          <p class="text-muted">Luxury flower style</p>
+          <a class="btn btn-success w-100">Buy Now</a>
         </div>
+      </div>
+    </div>
 
-        <div class="container">
+  </div>
+
+  <!-- second row -->
+  <div class="row g-4 mt-2">
+
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Rose Mix</h5>
+          <p class="text-muted">Fresh bouquet</p>
+          <a class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Spring Tulip</h5>
+          <p class="text-muted">Colorful flowers</p>
+          <a class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>White Lily</h5>
+          <p class="text-muted">Pure and clean</p>
+          <a class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/2.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>White Lily</h5>
+          <p class="text-muted">Pure and clean</p>
+          <a class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+</div>
+
+        <!-- <div class="container">
             <div class="row">
 
                 <div class="col-4">
@@ -542,293 +674,503 @@
 
 
             </div>
-        </div>
+        </div> -->
+
+        <div class="container my-5">
+
+  <div class="row g-4">
+
+    <!-- image 1 -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <a href="#">
+        <img src="./image/41.jpg" class="img-fluid rounded shadow-sm" alt="">
+      </a>
+    </div>
+
+    <!-- image 2 -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <a href="#">
+        <img src="./image/photo_2026-06-29_02-39-52.jpg" class="img-fluid rounded shadow-sm" alt="">
+      </a>
+    </div>
+
+    <!-- image 3 -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <a href="#">
+        <img src="./image/photo_2026-06-29_02-39-44.jpg" class="img-fluid rounded shadow-sm" alt="">
+      </a>
+    </div>
+
+  </div>
+
+</div>
 
         <!-- cards -->
+       <div class="container my-5">
+
+  <div class="row g-4">
+
+    <!-- card 1 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/56.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <h5>Rose Bouquet</h5>
+          <p class="text-muted">Fresh and beautiful flowers</p>
+          <a href="#" class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- card 2 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/14.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <h5>Tulip Mix</h5>
+          <p class="text-muted">Colorful spring flowers</p>
+          <a href="#" class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- card 3 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/33.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <h5>Lily White</h5>
+          <p class="text-muted">Pure and elegant</p>
+          <a href="#" class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- card 4 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <img src="./image/58.jpg" class="card-img-top" alt="">
+        <div class="card-body">
+          <h5>Orchid Luxury</h5>
+          <p class="text-muted">Premium flower design</p>
+          <a href="#" class="btn btn-success w-100">Buy Now</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
          <div class="container my-5">
-            <div class="row">
 
-                
-             <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/56.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
+  <div class="row align-items-center g-4">
 
-                
-             <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/14.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
+    <!-- TEXT -->
+    <div class="col-12 col-lg-8">
 
-                
-             <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/33.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
+      <h1 class="fw-bold">Fresh Exotic Flowers</h1>
+      <h2 class="text-success">In Our Store</h2>
 
-                
-             <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/58.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
+      <p class="text-muted mt-3">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Excepturi nam, fugit assumenda accusantium minus odit quam.
+      </p>
+
+      <button class="btn btn-success px-5 py-2 mt-3">
+        Buy Now
+      </button>
+
+    </div>
+
+    <!-- IMAGE -->
+    <div class="col-12 col-lg-4 text-center">
+
+      <img  src="./image/411.jpg"
+           class="img-fluid rounded shadow"
+           alt="flower">
+
+    </div>
+
+  </div>
+
+</div>
+
+
+        <div class="container my-5">
+
+  <!-- TITLE -->
+  <div class="text-center mb-4">
+    <h2>Bestseller Products</h2>
+    <p class="text-muted">
+      Latin words combined with a handful of model sentence structures
+      to generate Lorem Ipsum.
+    </p>
+  </div>
+
+  <!-- GRID -->
+  <div class="row g-4">
+
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="d-flex align-items-center bg-light p-3 rounded shadow-sm h-100">
+
+        <img src="./image/39.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Organic Rose</h5>
+
+          <!-- stars -->
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+
+          <button class="btn btn-success btn-sm">
+            View
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="d-flex align-items-center bg-light p-3 rounded shadow-sm h-100">
+
+        <img src="./image/39.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Organic Tulip</h5>
+
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+
+          <button class="btn btn-success btn-sm">View</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- card -->
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="d-flex align-items-center bg-light p-3 rounded shadow-sm h-100">
+
+        <img src="./image/39.jpg"
+             class="rounded-circle me-3"
+             width="80" height="80">
+
+        <div>
+          <h5 class="mb-1">Organic Lily</h5>
+
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+
+          <button class="btn btn-success btn-sm">View</button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- second row -->
+  <div class="row g-4 mt-1">
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="d-flex align-items-center bg-light p-3 rounded shadow-sm h-100">
+        <img src="./image/39.jpg" class="rounded-circle me-3" width="80" height="80">
+        <div>
+          <h5 class="mb-1">Organic Mix</h5>
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <button class="btn btn-success btn-sm">View</button>
+        </div>
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-4">
+      <div class="d-flex align-items-center bg-light p-3 rounded shadow-sm h-100">
+        <img src="./image/39.jpg" class="rounded-circle me-3" width="80" height="80">
+        <div>
+          <h5 class="mb-1">Organic Mix</h5>
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <button class="btn btn-success btn-sm">View</button>
+        </div>
+      </div>
+    </div>
+
+
+     <div class="col-12 col-md-6 col-lg-4">
+      <div class="d-flex align-items-center bg-light p-3 rounded shadow-sm h-100">
+        <img src="./image/39.jpg" class="rounded-circle me-3" width="80" height="80">
+        <div>
+          <h5 class="mb-1">Organic Mix</h5>
+          <div class="text-warning mb-2">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <button class="btn btn-success btn-sm">View</button>
+        </div>
+      </div>
+    </div>
+
+
+
+  </div>
+
+</div>
+
+            <div class="container my-5">
+
+  <div class="row g-4">
+
+    <!-- card 1 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+
+        <img src="./image/26.jpg" class="card-img-top" alt="">
+
+        <div class="card-body">
+          <h5>Rose Flower</h5>
+          <p class="text-muted">
+            Some quick example text for product description.
+          </p>
+          <a href="#" class="btn btn-success w-100">Go somewhere</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- card 2 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+
+        <img src="./image/06.jpg" class="card-img-top" alt="">
+
+        <div class="card-body">
+          <h5>Tulip Flower</h5>
+          <p class="text-muted">
+            Some quick example text for product description.
+          </p>
+          <a href="#" class="btn btn-success w-100">Go somewhere</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- card 3 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+
+        <img src="./image/399.jpg" class="card-img-top" alt="">
+
+        <div class="card-body">
+          <h5>Lily Flower</h5>
+          <p class="text-muted">
+            Some quick example text for product description.
+          </p>
+          <a href="#" class="btn btn-success w-100">Go somewhere</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- card 4 -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card h-100 shadow-sm">
+
+        <img src="./image/18.jpg" class="card-img-top" alt="">
+
+        <div class="card-body">
+          <h5>Orchid Flower</h5>
+          <p class="text-muted">
+            Some quick example text for product description.
+          </p>
+          <a href="#" class="btn btn-success w-100">Go somewhere</a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+        <div class="container my-5">
+
+  <div class="row g-4 text-center">
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="bg-light p-4 rounded shadow-sm h-100">
+
+        <i class="fa-solid fa-user fa-2x text-success mb-3"></i>
+
+        <h5 class="text-success mb-2">
+          Satisfied Customers
+        </h5>
+
+        <h3 class="fw-bold">2006</h3>
+
+      </div>
+    </div>
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="bg-light p-4 rounded shadow-sm h-100">
+
+        <i class="fa-solid fa-truck fa-2x text-success mb-3"></i>
+
+        <h5 class="text-success mb-2">
+          Delivered Orders
+        </h5>
+
+        <h3 class="fw-bold">3500</h3>
+
+      </div>
+    </div>
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="bg-light p-4 rounded shadow-sm h-100">
+
+        <i class="fa-solid fa-leaf fa-2x text-success mb-3"></i>
+
+        <h5 class="text-success mb-2">
+          Organic Flowers
+        </h5>
+
+        <h3 class="fw-bold">1200</h3>
+
+      </div>
+    </div>
+
+    <!-- item -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="bg-light p-4 rounded shadow-sm h-100">
+
+        <i class="fa-solid fa-award fa-2x text-success mb-3"></i>
+
+        <h5 class="text-success mb-2">
+          Awards
+        </h5>
+
+        <h3 class="fw-bold">15</h3>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+         <div class="container my-5">
+
+  <!-- title -->
+  <div class="text-center mb-5">
+    <h6 class="text-danger">Our Testimonial</h6>
+    <h2>Our Clients Saying!</h2>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- card -->
+    <div class="col-12 col-md-6">
+
+      <div class="bg-light p-4 rounded shadow-sm h-100">
+
+        <p class="text-muted">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Maiores quo voluptatem libero laboriosam rem amet.
+        </p>
+
+        <hr>
+
+        <div class="d-flex align-items-center gap-3">
+
+          <img src="./image/-23.jpg"
+               class="rounded-circle"
+               width="60" height="60">
+
+          <div>
+            <h6 class="mb-1">Client Professor</h6>
+
+            <div class="text-warning">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
             </div>
-         </div>
+          </div>
 
-         <div class="container ">
-            <div class="row my-5">
-                <div class="col-8 my-5">
-                    <h1>fresh exotic flower</h1>
-                    <h2>in our store</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi nam, fugit assumenda accusantium minus odit quam beatae distinctio iure, eos laborum? Eaque cumque minus commodi porro fugiat reiciendis, placeat delectus!</p>
-                    <button class="btn btn-secondary px-5 ">buy</button>
-                </div>
+        </div>
 
-                <div class="col-4">
-                    <img width="100%" src="./image/411.jpg" alt="">
-                </div>
+      </div>
+    </div>
+
+    <!-- card -->
+    <div class="col-12 col-md-6">
+
+      <div class="bg-light p-4 rounded shadow-sm h-100">
+
+        <p class="text-muted">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Maiores quo voluptatem libero laboriosam rem amet.
+        </p>
+
+        <hr>
+
+        <div class="d-flex align-items-center gap-3">
+
+          <img src="./image/-23.jpg"
+               class="rounded-circle"
+               width="60" height="60">
+
+          <div>
+            <h6 class="mb-1">Client Professor</h6>
+
+            <div class="text-warning">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
             </div>
-         </div>
+          </div>
 
+        </div>
 
-         <div>
-            <h1 class="text-center">Bestseller Products</h1>
-            <p class="text-center">Latin words, combined with a handful of model sentence structures, <br> to generate Lorem Ipsum which looks reasonable.</p>
-         </div>
+      </div>
 
-         <div class="container">
+    </div>
 
-            <div class="row">
-
-                <!-- first -->
-                 <div class="col-3 bg-light mx-5">
-                    <div class="row p-5">
-                        <div class="col-6">
-                            <img width="100%" class="rounded-circle" src="./image/39.jpg" alt="">
-                        </div>
-                        <div class="col-6">
-                            <h1>organic</h1>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-regular fa-star"></i>
-                            <button class="btn btn-success">view</button>
-                        </div>
-                    </div>
-                 </div>
-
-                 <!-- second -->
-
-                  <div class="col-3 bg-light mx-5 ">
-                    <div class="row p-5">
-                        <div class="col-6">
-                            <img width="100%" class="rounded-circle" src="./image/39.jpg" alt="">
-                        </div>
-                        <div class="col-6">
-                            <h1>organic</h1>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-regular fa-star"></i>
-                            <button class="btn btn-success">view</button>
-                        </div>
-                    </div>
-                 </div>
-
-
-                 <!-- third -->
-                   <div class="col-3 bg-light mx-3">
-                    <div class="row p-5">
-                        <div class="col-6">
-                            <img width="100%" class="rounded-circle" src="./image/39.jpg" alt="">
-                        </div>
-                        <div class="col-6">
-                            <h1>organic</h1>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-regular fa-star"></i>
-                            <button class="btn btn-success">view</button>
-                        </div>
-                    </div>
-                 </div>
-            </div>
-
-             <div class="row my-5">
-
-                <!-- first -->
-                 <div class="col-3 bg-light mx-5">
-                    <div class="row p-5">
-                        <div class="col-6">
-                            <img width="100%" class="rounded-circle" src="./image/39.jpg" alt="">
-                        </div>
-                        <div class="col-6">
-                            <h1>organic</h1>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-regular fa-star"></i>
-                            <button class="btn btn-success">view</button>
-                        </div>
-                    </div>
-                 </div>
-
-                 <!-- second -->
-
-                  <div class="col-3 bg-light mx-5 ">
-                    <div class="row p-5">
-                        <div class="col-6">
-                            <img width="100%" class="rounded-circle" src="./image/39.jpg" alt="">
-                        </div>
-                        <div class="col-6">
-                            <h1>organic</h1>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-regular fa-star"></i>
-                            <button class="btn btn-success">view</button>
-                        </div>
-                    </div>
-                 </div>
-
-
-                 <!-- third -->
-                   <div class="col-3 bg-light mx-3">
-                    <div class="row p-5">
-                        <div class="col-6">
-                            <img width="100%" class="rounded-circle" src="./image/39.jpg" alt="">
-                        </div>
-                        <div class="col-6">
-                            <h1>organic</h1>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-solid fa-star"></i>
-                            <i class="fa-regular fa-star"></i>
-                            <button class="btn btn-success">view</button>
-                        </div>
-                    </div>
-                 </div>
-            </div>
-
-
-            <div class="row">
-                 <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/26.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
-
-                 <div class="card col-3 mx-3 " style="width: 18rem; ">
-                                        <img src="./image/06.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
-
-
-                 <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/399.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
-
-                 <div class="card col-3 mx-3" style="width: 18rem; ">
-                                        <img src="./image/18.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                </div> 
-
-
-            </div>
-
-         </div>
-
-         <div class="container">
-            <div class="row my-5 ">
-
-                <div class="col-2 mx-4 text-center bg-light  ">
-                    <i class="fa-solid fa-person text-success p-3"></i>
-                    <h1 class="text-success">satisfied <br> customers</h1>
-                    <p>2006</p>
-                </div>
-
-                 <div class="col-2 mx-4 text-center bg-light  ">
-                    <i class="fa-solid fa-person text-success p-3 "></i>
-                    <h1 class="text-success">satisfied <br> customers</h1>
-                    <p>2006</p>
-                </div>
-
-                 <div class="col-2 mx-4 text-center bg-light ">
-                    <i class="fa-solid fa-person text-success p-3"></i>
-                    <h1 class="text-success">satisfied <br> customers</h1>
-                    <p>2006</p>
-                </div>
-
-                 <div class="col-2 mx-4 text-center bg-light ">
-                    <i class="fa-solid fa-person text-success p-3"></i>
-                    <h1 class="text-success">satisfied <br> customers</h1>
-                    <p>2006</p>
-                </div>
-
-
-            </div>
-         </div>
-
-         <div class="container">
-            <h2 class="text-center text-danger mt-5 ">our testimonial</h2>
-            <h1 class="text-center mb-5">oue client saying!</h1>
-            <div class="row mb-5">
-                <div class="col-5 bg-light mx-2">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores quo voluptatem libero laboriosam rem amet debitis laborum asperiores eum suscipit blanditiis ipsam consequatur doloribus, aut ad, atque vitae reiciendis id?</p><hr>
-                    <div>
-                        <img width="30%" src="./image/-23.jpg" alt="">
-                        <p>client profossore</p>
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        <i class="fa-regular fa-star"></i>
-                    </div>
-                </div>
-
-                 <div class="col-5 bg-light mx-5">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores quo voluptatem libero laboriosam rem amet debitis laborum asperiores eum suscipit blanditiis ipsam consequatur doloribus, aut ad, atque vitae reiciendis id?</p><hr>
-                    <div>
-                        <img width="30%" src="./image/-23.jpg" alt="">
-                        <p>client profossore</p>
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        <i class="fa-regular fa-star"></i>
-                    </div>
-                </div>
-
-            </div>
-         </div>
-
-
-
+  </div>
+</div>
          
              <!-- footer -->
 

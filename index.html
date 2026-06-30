@@ -149,58 +149,90 @@
     </style>
 </head>
 <body>
-    <!-- navbar -->
-     <div class="container">
-        <div class="row navbarr p-3 ">
-             <div class="col-lg-8 text-light ">
-            <i class="fa-solid fa-location-arrow "></i>
-        <a class="link text-secondary me-3" href="">123 Street , new york </a>
-        <i class="fa-solid fa-envelope ms-3"></i>
-        <a class="link text-secondary " href="">Email@Example.com</a>
-        </div>
-
-        <div class="col-lg-4 ">
-            <a class="link text-secondary " href="">privacy policy / </a>
-            <a class="link text-secondary " href="">Terms of Use / </a>
-            <a class="link text-secondary  " href="">Sales and refunds</a>
-        </div>
-        </div>
     
-    
+             <!-- Top bar -->
+<div class="container-fluid navbarr text-light py-2">
+  <div class="container">
+    <div class="row align-items-center">
 
-        <div class="row navbar">
-             <div class="col-md-3">
-                <a class="linke text-secondary " href="">FlowerStore</a>
-             </div>
-             <div class="col-md-3 ">
-                <div >
-                <div class="d-flex align-items-center gap-3">
-
-                        <a class="link text-secondary " href="#">Home</a>
-                        <a class="link text-secondary " href="#">Shop</a>
-                        <a class="link text-secondary" href="#">Contact</a>
-
-                            <div class="dropdown">
-                            <a class="text-secondary btn dropdown-toggle"
-                            href="#"
-                            role="button"
-                            data-bs-toggle="dropdown">
-                                Dropdown
-                            </a>
-
-                            <ul class="dropdown-menu">
-                                <li><a class="text-secondary dropdown-item" href="#">Action</a></li>
-                                <li><a class="text-secondary dropdown-item" href="#">Another action</a></li>
-                                <li><a class="text-secondary dropdown-item" href="#">Something else</a></li>
-                            </ul>
-                        </div>
-
-                    </div>
-
-             </div>
+      <div class="col-md-8 d-flex flex-wrap align-items-center gap-3">
+        <div>
+          <i class="fa-solid fa-location-arrow"></i>
+          <a class="text-secondary text-decoration-none" href="">
+            123 Street, New York
+          </a>
         </div>
-             </div>
-             </div>
+
+        <div>
+          <i class="fa-solid fa-envelope"></i>
+          <a class="text-secondary text-decoration-none" href="">
+            Email@example.com
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-4 text-md-end mt-2 mt-md-0">
+        <a class="text-secondary text-decoration-none me-2" href="">Privacy Policy /</a>
+        <a class="text-secondary text-decoration-none me-2" href="">Terms of Use /</a>
+        <a class="text-secondary text-decoration-none" href="">Sales and Refunds</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Main Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="#">
+      FlowerStore
+    </a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <!-- Links -->
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Shop</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button"
+            data-bs-toggle="dropdown">
+            Dropdown
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">cart</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else</a></li>
+          </ul>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
 
              <!-- body -->
 
@@ -220,234 +252,208 @@
 
              <!-- body -->
 
-             <div class="container-fluid">
-                <div class="row">
+            <div class="container-fluid">
+  <div class="container">
+    <div class="row">
 
-                
+      <!-- SIDEBAR -->
+      <div class="col-lg-3 col-md-4 mb-4">
 
-                    <!-- first -->
-                     <div class="col-3 ms-3 ">
-                        <h1>flower shop</h1>
-                        <div>
-                            <input type="search" class="gap-0" placeholder="keywords">
-                        <i class="fa-solid fa-magnifying-glass bg-light p-2 gap-0"></i>
-                        </div>
-                        
-                        <h1>categories</h1>
-                        <div class="row ">
-                        <div class="col-9">
-                            <a class="text-secondary link" href="">
-                                <i class="fa-solid fa-leaf"></i>
-                                tulip
-                            </a><br><br>
-                            <a class="text-secondary link"  href="">
-                                <i class="fa-solid fa-leaf"></i>
-                                rose                             </a><br><br>
-                            <a class="text-secondary link"  href="">
-                                <i class="fa-solid fa-leaf"></i>
-                                narges
-                            </a><br><br>
-                            <a class="text-secondary link "  href="">
-                                <i class="fa-solid fa-leaf"></i>
-                                lilum
-                            </a><br><br>
-                            <a class="text-secondary link"   href="">
-                                <i class="fa-solid fa-leaf"></i>
-                                holandy
-                            </a>
+        <h4>Flower Shop</h4>
 
-                        </div>
+        <!-- search -->
+        <div class="input-group my-3">
+          <input type="search" class="form-control" placeholder="Keywords">
+          <span class="input-group-text">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </span>
+        </div>
 
-                        <div class="col-3">
-                            <p>(4)</p>
-                            <p>(4)</p>
-                            <p>(4)</p>
-                            <p>(4)</p>
-                            <p>(4)</p>
-                        </div>
-                        </div>
+        <!-- categories -->
+        <h5>Categories</h5>
 
-                        <div>
-                            <h1 class="my-5">price</h1>
-                            <input type="range" class="form-range">
-                        </div>
+        <ul class="list-unstyled">
+          <li><i class="fa-solid fa-leaf"></i> Tulip (4)</li>
+          <li><i class="fa-solid fa-leaf"></i> Rose (4)</li>
+          <li><i class="fa-solid fa-leaf"></i> Narges (4)</li>
+          <li><i class="fa-solid fa-leaf"></i> Lilium (4)</li>
+          <li><i class="fa-solid fa-leaf"></i> Holland (4)</li>
+        </ul>
 
-                        <div>
-                            <h1>Aditional</h1>
-                            <input type="radio" class="form-radio">
-                            <label for="">organic</label><br><br>
-                            <input type="radio" class="form-radio">
-                            <label for="">fresh</label><br><br>
-                            <input type="radio" class="form-radio">
-                            <label for="">beatiful</label><br><br>
-                            <input type="radio" class="form-radio">
-                            <label for="">sales</label>
-                            
-                        </div>
-                        <div>
-                            <h2>featured products</h2>
-                            <div class="row">
-                                <div class="col-6">
-                                    <img width="100%" src="./image/photo_2026-06-28_11-24-26.jpg" alt="">
-                                </div>
-                                <div class="col-6 ">
-                                    <h3>rose <br> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> 
-                                    <i class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i><br>
-                                22.9 <del class="text-warning">41$</del></h3>
-                                </div>
-                            </div>
+        <!-- price -->
+        <h5 class="mt-4">Price</h5>
+        <input type="range" class="form-range">
 
-                            <div class="row my-5">
-                                <div class="col-6">
-                                    <img width="100%" src="./image/photo_2026-06-28_11-24-36.jpg" alt="">
-                                </div>
-                                <div class="col-6">
-                                    <h3>rose <br> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> 
-                                    <i class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i><br>
-                                22.9 <del class="text-secondary">41$</del></h3>
-                                </div>
-                            </div>
+        <!-- radio -->
+        <h5 class="mt-4">Additional</h5>
 
-                            <div class="row">
-                                <div class="col-6">
-                                    <img width="100%" src="./image/photo_2026-06-28_11-24-41.jpg" alt="">
-                                </div>
-                                <div class="col-6">
-                                    <h3>rose <br> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> 
-                                    <i class="fa-solid fa-star"></i> <i class="fa-regular fa-star"></i> <br>
-                                22.9 <del class="text-danger">41$</del></h3>
-                                </div>
-                            </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="a">
+          <label class="form-check-label">Organic</label>
+        </div>
 
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="a">
+          <label class="form-check-label">Fresh</label>
+        </div>
 
-                        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="a">
+          <label class="form-check-label">Beautiful</label>
+        </div>
 
-                        <div>
-                            <button class="button bg-light text-secondary rounded-pill px-5 py-3 border-none">vew more</button> 
-                           
-                        </div>
-                         <img width="100%" class="my-5 rounded-pill" src="./image/-01.jpg" alt="">
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="a">
+          <label class="form-check-label">Sales</label>
+        </div>
 
+      </div>
 
-                     
+      <!-- MAIN CONTENT -->
+      <div class="col-lg-9 col-md-8">
 
-                     </div>
+        <!-- sort -->
+        <div class="mb-4">
+          <select class="form-select">
+            <option>Sorting default</option>
+            <option>Price low</option>
+            <option>Price high</option>
+          </select>
+        </div>
 
-                     <!-- second -->
-                      <div class="col-8 ms-5">
+        <!-- products -->
+        <div class="row g-3">
 
-                            <div class="my-5">
-                                <select class="form-select" aria-label="Default select example ">
-                            <option selected>storing default </option>
-                            <option value="1">One</option>
-                            <option value="2">Two</option>
-                            <option value="3">Three</option>
-                            </select>
-                            </div>
+          <!-- card -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
 
-                            <div class="row">
-                                
-                                    <div class="card col-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div>  
+          <!-- copy cards -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
 
-                                        <div class="card col-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div>  
-
-                                        <div class="card col-3" style="width: 18rem;">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-                                
-                            </div>
-
-                            
-                            <div class="row">
-                                
-                                    <div class="card col-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div>  
-
-                                        <div class="card col-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div>  
-
-                                        <div class="card col-3" style="width: 18rem;">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-                                
-                            </div>
-
-                            
-                            <div class="row">
-                                
-                                    <div class="card col-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div>  
-
-                                        <div class="card col-3" style="width: 18rem; ">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div>  
-
-                                        <div class="card col-3" style="width: 18rem;">
-                                        <img src="./image/2.jpg" class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Card title</h5>
-                                            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                                            <a href="#" class="btn btn-success">Go somewhere</a>
-                                        </div>
-                                        </div> 
-                                
-                            </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
 
 
+        </div>
+        <!--  -->
 
-                      </div>
+        
+        <!-- products -->
+        <div class="row g-3">
+
+          <!-- card -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- copy cards -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
 
 
+        </div>
 
-                </div>
-             </div>
+
+        
+        <!-- products -->
+        <div class="row g-3">
+
+          <!-- card -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- copy cards -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100">
+              <img src="./image/2.jpg" class="card-img-top">
+              <div class="card-body">
+                <h5>Rose</h5>
+                <p>22.9$ <del>41$</del></p>
+                <a class="btn btn-success w-100">Buy</a>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+        
+
+      </div>
+
+    </div>
+  </div>
+</div>
              
 
 
@@ -584,7 +590,7 @@
 
                     <i class="fab fa-cc-paypal"></i>
 
-                </div> -->
+                </div> 
 
             </div>
 
