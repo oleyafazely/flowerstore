@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+         .link{
+            text-decoration: none; 
+        
+        }
+        
+        .two{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .navbarr{
+            background-color: #f1ead8a8;
+            border-top-left-radius: 70px;
+            border-bottom-right-radius: 70px;
+            border-top-right-radius: 20px;
+            border-bottom-left-radius: 20px;
+            
+        }
+        .bg-image{
+            background-image: url(./image/two.jpg);
+            padding: 50px;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .linke{
+            text-decoration: none;
+            font-size: 50px;
+        }
+        .bg-img{
+    background-image: url(./image/two.jpg);
+}
+
+   /* footer */
+       
+        .footer-section{
+    background:#f1ead8a8;
+    color:#a5a29ae4;
+    padding:70px 0 20px;
+}
+
+.logo{
+    color:#a5a29ae4;
+    font-weight:bold;
+}
+
+.footer-top{
+    border-bottom:1px solid #a5a29ae4;
+}
+
+.subscribe-box{
+    display:flex;
+    background:#a5a29ae4;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.subscribe-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:16px 25px;
+}
+
+.subscribe-box button{
+    border:none;
+    background:#a5a29ae4;
+    color:#ddd;
+    font-weight:600;
+    padding:0 30px;
+}
+
+.social-icon{
+    width:50px;
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:50%;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    color:#a5a29ae4;
+    text-decoration:none;
+    margin-left:8px;
+    transition:.3s;
+}
+
+.social-icon:hover{
+    background:#a5a29ae4;
+    color:#a5a29ae4;
+}
+
+.footer-section h3{
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.footer-section p{
+    color:#a5a29ae4;
+    line-height:2;
+}
+
+.footer-links{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links li{
+    margin-bottom:12px;
+}
+
+.footer-links a{
+    color:#a5a29ae4;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:brown;
+    padding-left:5px;
+}
+
+.read-btn{
+    background:transparent;
+    border:1px solid #a5a29ae4;
+    color:#a5a29ae4;
+    padding:10px 25px;
+    border-radius:30px;
+}
+
+.payment-icons i{
+    font-size:40px;
+    margin-right:10px;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.15);
+    color:#a5a29ae4;
+}
+
+
+body{
+    background:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.product-img{
+    width:100%;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.price{
+    color:#222;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.stars{
+    color:#f9a825;
+    font-size:20px;
+}
+
+.qty-btn{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#f4f4f4;
+    border:1px solid #ddd;
+}
+
+.qty-input{
+    width:70px;
+}
+
+.add-cart-btn{
+    border:2px solid #8bc34a;
+    color:#6dbb00;
+    padding:12px 35px;
+    border-radius:40px;
+    font-weight:600;
+}
+
+.add-cart-btn:hover{
+    background:#8bc34a;
+    color:white;
+}
+
+.sidebar-box h3{
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.list-group-item{
+    border:none;
+    padding:12px 0;
+}
+
+.featured-item{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.featured-item img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.nav-tabs .nav-link.active{
+    color:#7cb342;
+    border-color:#7cb342 #7cb342 white;
+}
+
+/* related */
+.related-products{
+    background:#fff;
+}
+
+.section-title{
+    font-size:55px;
+    font-weight:700;
+    color:#45595b;
+}
+
+.slider-btn{
+    width:55px;
+    height:55px;
+    border:2px solid #ffb524;
+    color:#7ac400;
+    background:#fff;
+    border-radius:30px;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.slider-btn:hover{
+    background:#7ac400;
+    color:#fff;
+}
+
+.product-card{
+    border:1px solid #9ed630;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+    background:#fff;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.image-box{
+    position:relative;
+}
+
+.image-box img{
+    width:100%;
+    height:290px;
+    object-fit:cover;
+}
+
+.badge-tag{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:#8bc400;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:25px;
+    font-size:18px;
+}
+
+.product-body{
+    padding:25px;
+}
+
+.product-body h3{
+    color:#45595b;
+    font-size:42px;
+    font-weight:500;
+}
+
+.product-body p{
+    color:#747d88;
+    font-size:20px;
+    line-height:1.7;
+    margin:20px 0;
+}
+
+.product-body h4{
+    color:#45595b;
+    font-weight:700;
+    font-size:32px;
+}
+
+.cart-btn{
+    border:2px solid #ffb524;
+    background:#fff;
+    color:#7ac400;
+    padding:10px 22px;
+    border-radius:35px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.cart-btn:hover{
+    background:#7ac400;
+    color:#fff;
+}
+
+.cart-btn i{
+    margin-right:8px;
+}
+
+.review-section{
+    background:#fff;
+}
+
+.custom-input{
+    border:none;
+    border-bottom:1px solid #ddd;
+    border-radius:0;
+    box-shadow:none;
+    font-size:20px;
+    padding:18px 10px;
+}
+
+.custom-input:focus{
+    box-shadow:none;
+    border-color:#8bc34a;
+}
+
+.custom-textarea{
+    border:1px solid #ddd;
+    border-radius:10px;
+    resize:none;
+    padding:20px;
+    font-size:18px;
+    box-shadow:none;
+}
+
+.custom-textarea:focus{
+    border-color:#8bc34a;
+    box-shadow:none;
+}
+
+.rating{
+    font-size:22px;
+    color:#6c757d;
+}
+
+.rating i{
+    color:#6c757d;
+    margin-left:5px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.rating i:hover{
+    color:#ffb524;
+}
+
+.submit-btn,
+.view-btn{
+    background:#fff;
+    color:#7ac400;
+    border:2px solid #ffb524;
+    border-radius:50px;
+    padding:16px 45px;
+    font-size:22px;
+    transition:.3s;
+}
+
+.submit-btn:hover,
+.view-btn:hover{
+    background:#7ac400;
+    color:#fff;
+}
+
+.banner{
+    position:relative;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.banner img{
+    width:100%;
+    height:460px;
+    object-fit:cover;
+}
+
+.banner-text{
+    position:absolute;
+    top:50%;
+    right:20px;
+    transform:translateY(-50%);
+    color:#ffb524;
+    font-size:48px;
+    font-weight:700;
+    line-height:1.2;
+    text-align:right;
+}
+
+@media(max-width:992px){
+
+    .banner{
+        margin-top:40px;
+    }
+
+    .submit-btn{
+        margin-top:20px;
+    }
+
+}
+    </style>
+</head>
+<body>
+
+
+    
+        <!-- Top bar -->
+<div class="container-fluid navbarr text-light py-2">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-8 d-flex flex-wrap align-items-center gap-3">
+        <div>
+          <i class="fa-solid fa-location-arrow"></i>
+          <a class="text-secondary text-decoration-none" href="">
+            123 Street, New York
+          </a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-envelope"></i>
+          <a class="text-secondary text-decoration-none" href="">
+            Email@example.com
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-4 text-md-end mt-2 mt-md-0">
+        <a class="text-secondary text-decoration-none me-2" href="">Privacy Policy /</a>
+        <a class="text-secondary text-decoration-none me-2" href="">Terms of Use /</a>
+        <a class="text-secondary text-decoration-none" href="">Sales and Refunds</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Main Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="#">
+      FlowerStore
+    </a>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <!-- Links -->
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+        <li class="nav-item">
+          <a class="nav-link" href="./home.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./index.html">Shop</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./contact.html">Contact</a>
+        </li>
+
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button"
+            data-bs-toggle="dropdown">
+            Dropdown
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./cart.html">cart</a></li>
+            <li><a class="dropdown-item" href="./chackout.html">check out</a></li>
+            <li><a class="dropdown-item" href="Testimonial.html">testimonial</a></li>
+            <li><a class="dropdown-item" href="./404 page.html">404 page</a></li>
+          </ul>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+ <!-- body -->
+
+             <div class="container-fluid my-3  p-0">
+                <div class="bg-image text-light ">
+                    
+                        <h1 class="text-center my-5">Testimonial</h1>
+                    <div class="two">
+                    <a class="link text-light " href="">Shop / </a>
+                    <a href="" class="link text-light mx-3">Pages / </a>
+                    <h3>shop</h3>
+                    </div>
+
+
+                </div>
+             </div>
+
+
+             <div class="container py-5">
+
+<div class="row">
+
+<!-- Left Content -->
+
+<div class="col-lg-9">
+
+<div class="row">
+
+<div class="col-md-6">
+<img src="./image/-23.jpg" class="img-fluid product-img">
+</div>
+
+<div class="col-md-6">
+
+<h2 class="fw-bold">store</h2>
+
+<p class="text-muted">
+Category:
+<span class="text-success">Vegetables</span>
+</p>
+
+<h3 class="price">$3.35</h3>
+
+<div class="stars mb-3">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="far fa-star"></i>
+</div>
+
+<p>
+The generated Lorem Ipsum is therefore always free from repetition
+injected humour, or non-characteristic words etc.
+</p>
+
+<p>
+Susp endisse ultricies nisi vel quam suscipit.
+Sabertooth peacock flounder; chain pickerel hatchetfish.
+</p>
+
+<div class="d-flex align-items-center my-4">
+
+<button class="btn qty-btn">-</button>
+
+<input type="text" class="form-control text-center qty-input mx-2" value="1">
+
+<button class="btn qty-btn">+</button>
+
+</div>
+
+<button class="btn add-cart-btn">
+<i class="fa-solid fa-bag-shopping"></i>
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- Tabs -->
+
+<ul class="nav nav-tabs mt-5">
+
+<li class="nav-item">
+<a class="nav-link active" data-bs-toggle="tab" href="#desc">
+Description
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" data-bs-toggle="tab" href="#review">
+Reviews
+</a>
+</li>
+
+</ul>
+
+<div class="tab-content border p-4">
+
+<div class="tab-pane fade show active" id="desc">
+
+<p>
+The generated Lorem Ipsum is therefore always free from repetition
+injected humour, or non-characteristic words etc.
+</p>
+
+</div>
+
+<div class="tab-pane fade" id="review">
+
+<p>No reviews yet.</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Sidebar -->
+
+<div class="col-lg-3">
+
+<!-- Search -->
+
+<div class="input-group mb-5">
+
+<input class="form-control" placeholder="keywords">
+
+<button class="btn btn-success">
+
+<i class="fa fa-search"></i>
+
+</button>
+
+</div>
+
+<!-- Categories -->
+
+<div class="sidebar-box">
+
+<h3>Categories</h3>
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item d-flex justify-content-between">
+rose
+<span>(3)</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+narges
+<span>(5)</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+lilum
+<span>(2)</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+laleh
+<span>(8)</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+daughter
+<span>(5)</span>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Featured Products -->
+
+<div class="sidebar-box mt-5">
+
+<h3 class="mb-4">Featured Products</h3>
+
+<div class="featured-item">
+
+<img src="image/-01.jpg">
+
+<div>
+
+<h6>Big Banana</h6>
+
+<div class="text-warning">
+★★★★☆
+</div>
+
+<div>
+
+<span class="fw-bold">$2.99</span>
+
+<del class="text-danger">$4.11</del>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="featured-item">
+
+<img src="./image/2.jpg">
+
+<div>
+
+<h6>Big Strawberry</h6>
+
+<div class="text-warning">
+★★★★☆
+</div>
+
+<div>
+
+<span class="fw-bold">$2.99</span>
+
+<del class="text-danger">$4.11</del>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="featured-item">
+
+<img src="./image/05.jpg">
+
+<div>
+
+<h6>Fresh Broccoli</h6>
+
+<div class="text-warning">
+★★★★☆
+</div>
+
+<div>
+
+<span class="fw-bold">$3.35</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- main -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<section class="review-section py-5">
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Review Form -->
+
+            <div class="col-lg-9">
+
+                <form>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-4">
+                            <input type="text"
+                                class="form-control custom-input"
+                                placeholder="Your Name *">
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <input type="email"
+                                class="form-control custom-input"
+                                placeholder="Your Email *">
+                        </div>
+
+                    </div>
+
+                    <div class="mb-5">
+
+                        <label class="form-label mb-3">
+                            Your Review *
+                        </label>
+
+                        <textarea
+                            class="form-control custom-textarea"
+                            rows="10"></textarea>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center flex-wrap">
+
+                        <div class="rating">
+
+                            <span>Please rate:</span>
+
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+
+                        </div>
+
+                        <button class="submit-btn">
+                            Post Comment
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- Sidebar -->
+
+            <div class="col-lg-3">
+
+                <button class="view-btn w-100 mb-5">
+                    View More
+                </button>
+
+                <div class="banner">
+
+                    <img src="./image/30.jpg">
+
+                    <div class="banner-text">
+                        Fresh <br>
+                        flower <br>
+                        Banner
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- related -->
+
+
+
+<section class="related-products py-5">
+
+    <div class="container">
+
+        <!-- Heading -->
+
+        <div class="d-flex justify-content-between align-items-center mb-5">
+
+            <h1 class="section-title">Related products</h1>
+
+            <div>
+                <button class="slider-btn">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+                <button class="slider-btn">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Card -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <div class="image-box">
+
+                        <img src="./image/24.jpg">
+
+                        <span class="badge-tag">flowers</span>
+
+                    </div>
+
+                    <div class="product-body">
+
+                        <h3>roses</h3>
+
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit sed do eiusmod.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h4>$7.99 / kg</h4>
+
+                            <button class="cart-btn">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                Add to cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <div class="image-box">
+
+                        <img src="./image/03.jpg">
+
+                        <span class="badge-tag">flowers</span>
+
+                    </div>
+
+                    <div class="product-body">
+
+                        <h3>lales</h3>
+
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit sed do eiusmod.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h4>$7.99 / kg</h4>
+
+                            <button class="cart-btn">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                Add to cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <div class="image-box">
+
+                        <img src="./image/24.jpg">
+
+                        <span class="badge-tag">flowers</span>
+
+                    </div>
+
+                    <div class="product-body">
+
+                        <h3>store</h3>
+
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit sed do eiusmod.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h4>$7.99 / kg</h4>
+
+                            <button class="cart-btn">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                Add to cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="product-card">
+
+                    <div class="image-box">
+
+                        <img src="./image/03.jpg">
+
+                        <span class="badge-tag">flowers</span>
+
+                    </div>
+
+                    <div class="product-body">
+
+                        <h3>lilum</h3>
+
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit sed do eiusmod.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h4>$4.99 / kg</h4>
+
+                            <button class="cart-btn">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                Add to cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+              <!-- footer -->
+
+
+             <footer class="footer-section">
+
+    <div class="container">
+
+        <!-- Top Footer -->
+
+        <div class="row align-items-center footer-top pb-4 mb-5">
+
+            <div class="col-lg-3 mb-4 mb-lg-0">
+
+                <h2 class="logo">FlowerStore</h2>
+
+                <p class="text-secondary m-0">Fresh products</p>
+
+            </div>
+
+            <div class="col-lg-6 mb-4 mb-lg-0">
+
+                <div class="subscribe-box">
+
+                    <input type="email" placeholder="Your Email">
+
+                    <button>Subscribe Now</button>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 text-lg-end">
+
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Content -->
+
+        <div class="row g-4">
+
+            <div class="col-lg-3">
+
+                <h3>Why People Like us!</h3>
+
+                <p>
+
+                    typesetting, remaining essentially unchanged.
+
+                    It was popularised in the 1960s with the like
+
+                    Aldus PageMaker including of Lorem Ipsum.
+
+                </p>
+
+                <button class="read-btn">Read More</button>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h3>Shop Info</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">About Us</a></li>
+
+                    <li><a href="#">Contact Us</a></li>
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                    <li><a href="#">Terms & Condition</a></li>
+
+                    <li><a href="#">Return Policy</a></li>
+
+                    <li><a href="#">FAQs & Help</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h3>Account</h3>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">My Account</a></li>
+
+                    <li><a href="#">Shop Details</a></li>
+
+                    <li><a href="#">Shopping Cart</a></li>
+
+                    <li><a href="#">Wishlist</a></li>
+
+                    <li><a href="#">Order History</a></li>
+
+                    <li><a href="#">International Orders</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="col-lg-3">
+
+                <h3>Contact</h3>
+
+                <p>Address: 1429 Netus Rd, NY 48247</p>
+
+                <p>Email: Example@gmail.com</p>
+
+                <p>Phone: +0123 4567 8910</p>
+
+                <h5 class="mt-4">Payment Accepted</h5>
+
+                <!-- <div class="payment-icons">
+
+                    <i class="fab fa-cc-visa"></i>
+
+                    <i class="fab fa-cc-mastercard"></i>
+
+                    <i class="fab fa-cc-discover"></i>
+
+                    <i class="fab fa-cc-paypal"></i>
+
+                </div> 
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Footer -->
+
+        <div class="footer-bottom mt-5 pt-4">
+
+            <div class="row">
+
+                <div class="col-md-6">
+
+                    © Your Site Name, All right reserved.
+
+                </div>
+
+                <div class="col-md-6 text-md-end">
+
+                    Designed By HTML Codex
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
